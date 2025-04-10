@@ -19,7 +19,7 @@ Se han seleccionado dos tipografías principales para mantener coherencia visual
 - **Bebas Neue**: usada para títulos y encabezados por su estilo moderno y legible.
 - **Arial**: empleada para el cuerpo del texto por su simplicidad y buena legibilidad en pantalla.
 
-![Fuentes](https://github.com/user-attachments/assets/ef2adbe4-1418-4bb4-ae7f-bb3c83383bc6)
+![Fuentes](https://github.com/user-attachments/assets/8e956f62-b193-4539-b251-77b20e69f873)
 
 ## 🧭 Estructura y Wireframes
 
