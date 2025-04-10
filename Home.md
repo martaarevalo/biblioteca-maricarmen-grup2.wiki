@@ -1,6 +1,7 @@
 # Biblioteca Maricarmen – Institut Esteve Terradas i Illa
 
-¡Bienvenido a la wiki del proyecto **Biblioteca Maricarmen**! Este es un proyecto web desarrollado para la gestión y visualización de libros de la biblioteca del **Institut Esteve Terradas i Illa**.
+¡Bienvenido a la wiki del proyecto **Biblioteca Maricarmen**, hecho por Marta, Jose y Luciano!  
+Este es un proyecto web desarrollado para la gestión y visualización de libros de la biblioteca del **Institut Esteve Terradas i Illa**.
 
 ## Objetivo del Proyecto
 
@@ -8,7 +9,7 @@ El propósito de este proyecto es digitalizar la experiencia de la biblioteca, p
 
 ## Paleta de Colores
 
-A continuación se presenta la paleta de colores seleccionada para la interfaz del sitio web. Esta paleta fue elegida para transmitir claridad, profesionalismo y accesibilidad.
+A continuación, se presenta la paleta de colores seleccionada para la interfaz del sitio web. Esta paleta, compuesta por tonalidades azules, fue elegida para transmitir claridad, profesionalismo y accesibilidad.
 
 ![ColoresBiblio](https://github.com/user-attachments/assets/35a0e278-8a27-4450-9ba0-f54758aa2221)
 
@@ -25,22 +26,22 @@ Se han seleccionado dos tipografías principales para mantener coherencia visual
 
 El diseño de la página web se ha estructurado teniendo en cuenta dos tipos de usuarios:
 
-1. **Usuarios normales**: pueden buscar libros, consultar disponibilidad, y realizar reservas.
-2. **Bibliotecaria**: tiene acceso a funciones administrativas como añadir, editar o eliminar libros.
+1. **Usuarios normales**: pueden buscar libros y consultar el catálogo en la página web.
+2. **Bibliotecaria**: tiene acceso a funciones administrativas como añadir, editar o eliminar libros, así como añadir o editar usuarios.
 
 ### Wireframes - Usuario Normal
 
-A continuación se muestran los wireframes diseñados para los usuarios normales de la biblioteca:
+A continuación, se muestran los wireframes diseñados para los usuarios normales de la biblioteca:
 
 **Login**
 
 ![login](https://github.com/user-attachments/assets/80695c42-cd02-48d2-b2da-6a76374122e1)
 
-**Catàleg**
+**Catálogo**
 
 ![Cataleg](https://github.com/user-attachments/assets/e88a25bd-5784-492e-a963-eabfe8df0539)
 
-**Llibre**
+**Libro**
 
 ![Llibre](https://github.com/user-attachments/assets/1642e33b-d1d5-44a8-8969-2660255aeec1)
 
@@ -48,20 +49,19 @@ A continuación se muestran los wireframes diseñados para los usuarios normales
 
 ![Perfil](https://github.com/user-attachments/assets/2b9fc454-2b4c-455c-85f1-800c09baba68)
 
-
 ### Wireframes - Bibliotecaria
 
-Y estos son los wireframes para la vista de la bibliotecaria:
+A continuación, se muestran los wireframes correspondientes a la vista de la bibliotecaria:
 
-**CSV**
+**Gestión de CSV**
 
 ![CSV](https://github.com/user-attachments/assets/7ac9120c-a8f8-4d6e-b3f6-7279aa793b12)
 
-**Usuaris**
+**Gestión de Usuarios**
 
 ![BuscarUsuaris](https://github.com/user-attachments/assets/ffae7110-d964-495f-8656-1074239f8ff1)
 
-**Perfil Usuaris / Bibliotecari**
+**Perfil de Usuario / Bibliotecaria**
 
 ![usuariBiblio](https://github.com/user-attachments/assets/1582ec89-bc57-47b3-8369-87f71c050f25)
 
