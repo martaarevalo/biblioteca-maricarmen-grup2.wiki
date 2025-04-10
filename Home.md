@@ -2,17 +2,17 @@
 
 ¡Bienvenido a la wiki del proyecto **Biblioteca Maricarmen**! Este es un proyecto web desarrollado para la gestión y visualización de libros de la biblioteca del **Institut Esteve Terradas i Illa**.
 
-## 🎯 Objetivo del Proyecto
+## Objetivo del Proyecto
 
 El propósito de este proyecto es digitalizar la experiencia de la biblioteca, permitiendo tanto a los usuarios como a la bibliotecaria interactuar con el sistema de forma intuitiva, rápida y eficiente.
 
-## 🎨 Paleta de Colores
+## Paleta de Colores
 
 A continuación se presenta la paleta de colores seleccionada para la interfaz del sitio web. Esta paleta fue elegida para transmitir claridad, profesionalismo y accesibilidad.
 
-![ColoresBiblio](https://github.com/user-attachments/assets/c353e9da-8488-48bd-8f8a-a0c02b6113ea)
+![ColoresBiblio](https://github.com/user-attachments/assets/35a0e278-8a27-4450-9ba0-f54758aa2221)
 
-## 🖋️ Tipografía
+## Tipografía
 
 Se han seleccionado dos tipografías principales para mantener coherencia visual y jerarquía:
 
@@ -21,7 +21,7 @@ Se han seleccionado dos tipografías principales para mantener coherencia visual
 
 ![Fuentes](https://github.com/user-attachments/assets/d7b81d44-e87f-465b-8df5-336c2c411d45)
 
-## 🧭 Estructura y Wireframes
+## Estructura y Wireframes
 
 El diseño de la página web se ha estructurado teniendo en cuenta dos tipos de usuarios:
 
